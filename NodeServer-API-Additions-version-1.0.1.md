@@ -4,8 +4,8 @@ STDIN: {"params": {"apiver": "1.0.1", "isyver": "5.0.2", "sandbox": "/home/pi/de
 
 These are referenced by:
 
-isyver: self.poly.isyver
-apiver: self.poly.apiver
-sandbox: self.poly.sandbox
-name: self.poly.name
+    isyver: self.poly.isyver
+    apiver: self.poly.apiver
+    sandbox: self.poly.sandbox
+    name: self.poly.name
 
