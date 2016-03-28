@@ -1,0 +1,11 @@
+Added the following Params passed to node_servers for their reference.
+
+STDIN: {"params": {"apiver": "1.0.1", "isyver": "5.0.2", "sandbox": "/home/pi/dev/Polyglot/config/hue", "name": "NodeServerName"}}
+
+These are referenced by:
+
+isyver: self.poly.isyver
+apiver: self.poly.apiver
+sandbox: self.poly.sandbox
+name: self.poly.name
+
