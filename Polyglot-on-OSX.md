@@ -8,4 +8,6 @@ This will automatically launch the XCODE installer.
 Once XCODE is installed run:  
 `sudo easy_install pip (installs pip 8.1.1)`  
 
-Now we are ready to get our binary or clone the github repository.
+Now we are ready to get our binary or clone the github repository.  
+
+Follow the instructions for each method here: []
