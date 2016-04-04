@@ -10,4 +10,4 @@ Once XCODE is installed run:
 
 Now we are ready to get our binary or clone the github repository.  
 
-Follow the instructions for each method here: []
+Follow the instructions for each method in the [README](https://github.com/UniversalDevicesInc/Polyglot/wiki/Polyglot-README)
