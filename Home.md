@@ -1,3 +1,5 @@
+# Polyglot README
+
 ## There are two ways to run polyglot. The choice is yours. 
 ## Version 0.0.1
 Initial Unstable Release. April 1st. 2016
