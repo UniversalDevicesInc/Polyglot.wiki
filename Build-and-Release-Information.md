@@ -10,3 +10,10 @@ Updated 4/4/2016
 
 
 ## Any BUGS or issues MUST reference the PGVERSION. This is logged upon polyglot startup. 
+
+## Updating documentation
+
+If any changes require updating the Polyglot documentation this is the responsibility of the person making the changes.
+
+The API documentation is included in the code and is generated in the docs directory.  To build the documentation you must have all developer requirements installed with `sudo pip install -r requirements-dev.txt`.  Then inside the docs directory run 'make html' to generate the html and review the generated html files.
+
