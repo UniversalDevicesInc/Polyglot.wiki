@@ -17,3 +17,4 @@ If any changes require updating the Polyglot documentation this is the responsib
 
 The API documentation is included in the code and is generated in the docs directory.  To build the documentation you must have all developer requirements installed with `sudo pip install -r requirements-dev.txt`.  Then inside the docs directory run 'make html' to generate the html and review the generated html files.
 
+Currently the Polyglot version is hardcoded in docs/conf.py, which should be changed to reference the PGVERSION in version.py.  This previously was set to "alpha" but it should track the Polyglot version.
