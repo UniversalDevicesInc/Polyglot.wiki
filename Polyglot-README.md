@@ -2,7 +2,7 @@
 
 ## There are two ways to run polyglot. The choice is yours. 
 ## Version 0.0.2
-Initial Unstable Release. April 19th. 2016
+Unstable Release. April 19th. 2016
 
 These methods are for linux debian x86 or raspbian on a rpi. 
 
