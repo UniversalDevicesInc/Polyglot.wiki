@@ -9,4 +9,5 @@ OSX Instructions [HERE](https://github.com/UniversalDevicesInc/Polyglot/wiki/Pol
 
 If you want to contribute, check out the build and release information [here](https://github.com/UniversalDevicesInc/Polyglot/wiki/Build-and-Release-Information)  
 
-Technical documentation is in the repository under the docs folder.
+All documentation is located [here]
+(http://ud-polyglot.readthedocs.io/)
